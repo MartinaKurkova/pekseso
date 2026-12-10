@@ -5,7 +5,7 @@ title: "Pexeso Psi | Hra, která baví děti i rodiče"
 price: 165
 subheading: "Najděte si svého psího parťáka"
 folder: "Psi"
-stripe_id: "price_1Ul9brJdC0N7uBdkqw6WovZt" 
+stripe_id: "price_1UlAEYJdC0N7uBdkSvAn7FKJ" 
 
 # SEO & Social
 metaTitle: "Pexeso Psi | Hra, která baví děti i rodiče"
